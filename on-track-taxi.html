@@ -1,0 +1,1456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="On Track Taxi - Book safe, comfortable, affordable taxi across India. 24/7 professional cab booking service. Call +91 8533932791">
+<meta name="keywords" content="taxi booking India, cab service, Agra taxi, outstation taxi, airport taxi, on track taxi">
+<title>On Track Taxi | Professional Cab Booking Across India</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#0EA5E9;
+  --primary-dark:#0284C7;
+  --primary-light:#E0F2FE;
+  --accent:#F59E0B;
+  --accent-dark:#D97706;
+  --bg:#F8FAFC;
+  --white:#FFFFFF;
+  --text:#0F172A;
+  --text-muted:#64748B;
+  --border:#E2E8F0;
+  --card:#FFFFFF;
+  --shadow:0 4px 24px rgba(14,165,233,0.10);
+  --shadow-lg:0 8px 40px rgba(14,165,233,0.18);
+  --radius:14px;
+  --radius-sm:8px;
+  --font-head:'Syne',sans-serif;
+  --font-body:'DM Sans',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--bg);color:var(--text);overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{max-width:100%}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+
+/* NAVBAR */
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,0.95);backdrop-filter:blur(20px);border-bottom:1px solid rgba(14,165,233,0.12);padding:12px 0;transition:all 0.3s}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--font-head);font-weight:800;font-size:1.4rem;color:var(--primary)}
+.logo-icon{width:38px;height:38px;background:linear-gradient(135deg,#0EA5E9,#0284C7);border-radius:10px;display:flex;align-items:center;justify-content:center}
+.logo-icon svg{width:22px;height:22px;fill:white}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none}
+.nav-links a{padding:8px 14px;border-radius:8px;font-size:0.88rem;font-weight:500;color:var(--text-muted);transition:all 0.2s;white-space:nowrap}
+.nav-links a:hover{color:var(--primary);background:var(--primary-light)}
+.nav-ctas{display:flex;align-items:center;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:10px;font-weight:600;font-size:0.88rem;border:none;cursor:pointer;transition:all 0.25s;font-family:var(--font-body)}
+.btn-primary{background:linear-gradient(135deg,#0EA5E9,#0284C7);color:white;box-shadow:0 4px 14px rgba(14,165,233,0.35)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(14,165,233,0.45)}
+.btn-whatsapp{background:linear-gradient(135deg,#25D366,#128C7E);color:white;box-shadow:0 4px 14px rgba(37,211,102,0.35)}
+.btn-whatsapp:hover{transform:translateY(-1px)}
+.btn-outline{background:transparent;border:1.5px solid var(--primary);color:var(--primary)}
+.btn-outline:hover{background:var(--primary-light)}
+.btn-accent{background:linear-gradient(135deg,#F59E0B,#D97706);color:white;box-shadow:0 4px 14px rgba(245,158,11,0.35)}
+.btn-accent:hover{transform:translateY(-1px)}
+.btn-lg{padding:14px 28px;font-size:1rem;border-radius:12px}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px}
+.hamburger span{width:24px;height:2px;background:var(--text);border-radius:2px;transition:all 0.3s}
+
+/* HERO */
+.hero{min-height:100vh;background:linear-gradient(135deg,#F0F9FF 0%,#E0F2FE 40%,#FEF3C7 100%);padding-top:80px;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-50%;right:-10%;width:70%;height:180%;background:radial-gradient(ellipse,rgba(14,165,233,0.08) 0%,transparent 70%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:60px 0}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(14,165,233,0.1);border:1px solid rgba(14,165,233,0.2);color:var(--primary);padding:8px 16px;border-radius:50px;font-size:0.82rem;font-weight:600;margin-bottom:24px}
+.hero-badge::before{content:'';width:8px;height:8px;background:#22C55E;border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.5;transform:scale(1.5)}}
+.hero h1{font-family:var(--font-head);font-size:3.2rem;font-weight:800;line-height:1.15;color:var(--text);margin-bottom:20px}
+.hero h1 .highlight{color:var(--primary)}
+.hero p{font-size:1.1rem;color:var(--text-muted);line-height:1.7;margin-bottom:32px;max-width:480px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:40px}
+.hero-stats{display:flex;gap:32px}
+.stat{text-align:center}
+.stat-num{font-family:var(--font-head);font-size:1.6rem;font-weight:800;color:var(--primary)}
+.stat-label{font-size:0.8rem;color:var(--text-muted)}
+.trust-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.trust-badge{display:flex;align-items:center;gap:6px;background:white;border:1px solid var(--border);border-radius:8px;padding:6px 12px;font-size:0.8rem;font-weight:500;color:var(--text-muted);box-shadow:0 2px 8px rgba(0,0,0,0.05)}
+.trust-badge svg{width:16px;height:16px;color:var(--primary)}
+
+/* TAXI ANIMATION */
+.taxi-scene{position:relative;display:flex;align-items:center;justify-content:center}
+.road{position:relative;width:100%;height:320px;display:flex;align-items:center;justify-content:center}
+.taxi-3d{animation:float 3s ease-in-out infinite;filter:drop-shadow(0 20px 30px rgba(14,165,233,0.25))}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-16px) rotate(2deg)}}
+.floating-card{position:absolute;background:white;border-radius:12px;padding:12px 16px;box-shadow:0 8px 32px rgba(0,0,0,0.12);display:flex;align-items:center;gap:10px;font-size:0.82rem;font-weight:600;animation:floatCard 4s ease-in-out infinite}
+.fc-1{top:10%;right:0;animation-delay:0s}
+.fc-2{bottom:15%;left:0;animation-delay:1.5s}
+@keyframes floatCard{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.fc-dot{width:10px;height:10px;border-radius:50%}
+
+/* SECTION STYLES */
+.section{padding:80px 0}
+.section-alt{background:white}
+.section-header{text-align:center;margin-bottom:56px}
+.section-tag{display:inline-block;background:var(--primary-light);color:var(--primary);padding:6px 16px;border-radius:50px;font-size:0.82rem;font-weight:600;margin-bottom:12px}
+.section-title{font-family:var(--font-head);font-size:2.4rem;font-weight:800;color:var(--text);margin-bottom:12px}
+.section-sub{color:var(--text-muted);font-size:1.05rem;max-width:560px;margin:0 auto}
+
+/* BOOKING FORM */
+.booking-section{padding:80px 0;background:linear-gradient(135deg,#0EA5E9 0%,#0284C7 100%)}
+.booking-wrapper{background:white;border-radius:24px;padding:40px;box-shadow:0 20px 60px rgba(0,0,0,0.15)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.form-full{grid-column:1/-1}
+.form-group{display:flex;flex-direction:column;gap:6px}
+.form-label{font-size:0.85rem;font-weight:600;color:var(--text)}
+.form-input,.form-select,.form-textarea{width:100%;padding:12px 16px;border:1.5px solid var(--border);border-radius:10px;font-size:0.92rem;font-family:var(--font-body);color:var(--text);background:white;transition:all 0.2s;outline:none}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(14,165,233,0.12)}
+.form-textarea{resize:vertical;min-height:90px}
+.form-section-title{grid-column:1/-1;font-family:var(--font-head);font-size:1.1rem;font-weight:700;color:var(--primary);border-bottom:2px solid var(--primary-light);padding-bottom:8px;margin-top:8px}
+.car-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;grid-column:1/-1}
+.car-option{position:relative}
+.car-option input{position:absolute;opacity:0;width:0;height:0}
+.car-label{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 8px;border:1.5px solid var(--border);border-radius:10px;cursor:pointer;text-align:center;font-size:0.8rem;font-weight:500;transition:all 0.2s;background:var(--bg)}
+.car-label:hover{border-color:var(--primary);background:var(--primary-light)}
+.car-option input:checked + .car-label{border-color:var(--primary);background:var(--primary-light);color:var(--primary)}
+.car-icon{font-size:1.6rem}
+.payment-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;grid-column:1/-1}
+.pay-option input{position:absolute;opacity:0;width:0;height:0}
+.pay-option{position:relative}
+.pay-label{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px;border:1.5px solid var(--border);border-radius:10px;cursor:pointer;font-size:0.78rem;font-weight:600;transition:all 0.2s;text-align:center}
+.pay-label:hover{border-color:var(--primary)}
+.pay-option input:checked + .pay-label{border-color:var(--primary);background:var(--primary-light);color:var(--primary)}
+.submit-btn{grid-column:1/-1;padding:16px;font-size:1.05rem;border-radius:12px;background:linear-gradient(135deg,#0EA5E9,#0284C7);color:white;border:none;cursor:pointer;font-weight:700;font-family:var(--font-head);transition:all 0.3s;box-shadow:0 6px 20px rgba(14,165,233,0.35)}
+.submit-btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(14,165,233,0.45)}
+.search-dropdown{position:relative}
+.suggestions-list{position:absolute;top:calc(100% + 4px);left:0;right:0;background:white;border:1.5px solid var(--primary);border-radius:10px;max-height:220px;overflow-y:auto;z-index:100;display:none;box-shadow:0 8px 24px rgba(0,0,0,0.12)}
+.suggestions-list.active{display:block}
+.suggestion-item{padding:10px 14px;cursor:pointer;font-size:0.88rem;transition:background 0.15s;border-bottom:1px solid var(--border)}
+.suggestion-item:last-child{border-bottom:none}
+.suggestion-item:hover{background:var(--primary-light);color:var(--primary)}
+
+/* FARE CALCULATOR */
+.fare-calculator{background:white;border-radius:20px;padding:36px;box-shadow:var(--shadow)}
+.fare-result{background:linear-gradient(135deg,#F0F9FF,#E0F2FE);border-radius:14px;padding:24px;margin-top:20px;display:none}
+.fare-result.show{display:block}
+.fare-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid rgba(14,165,233,0.15)}
+.fare-row:last-child{border-bottom:none;font-weight:700;font-size:1.1rem;color:var(--primary)}
+
+/* CARS */
+.cars-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.car-card{background:white;border-radius:18px;padding:24px;border:1px solid var(--border);box-shadow:var(--shadow);transition:all 0.3s;text-align:center}
+.car-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--primary)}
+.car-img{width:100%;height:120px;object-fit:contain;margin-bottom:16px;filter:drop-shadow(0 8px 16px rgba(0,0,0,0.12))}
+.car-name{font-family:var(--font-head);font-size:1.05rem;font-weight:700;margin-bottom:8px}
+.car-specs{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:12px}
+.car-spec{background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:4px 10px;font-size:0.75rem;color:var(--text-muted)}
+.car-price{font-family:var(--font-head);font-size:1.2rem;font-weight:800;color:var(--primary);margin-bottom:14px}
+.car-price span{font-size:0.8rem;color:var(--text-muted);font-weight:400}
+.car-book-btn{width:100%;padding:10px;background:linear-gradient(135deg,#0EA5E9,#0284C7);color:white;border:none;border-radius:10px;font-weight:600;cursor:pointer;font-family:var(--font-body);font-size:0.88rem;transition:all 0.25s}
+.car-book-btn:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(14,165,233,0.35)}
+
+/* ROUTES */
+.routes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.route-card{background:white;border-radius:16px;padding:20px 24px;border:1px solid var(--border);box-shadow:0 2px 12px rgba(0,0,0,0.06);display:flex;align-items:center;justify-content:space-between;transition:all 0.3s;cursor:pointer}
+.route-card:hover{border-color:var(--primary);box-shadow:var(--shadow);transform:translateY(-3px)}
+.route-from-to{display:flex;align-items:center;gap:10px}
+.route-city{font-weight:600;font-size:0.92rem}
+.route-arrow{color:var(--primary);font-size:1.2rem}
+.route-info{text-align:right}
+.route-dist{font-size:0.8rem;color:var(--text-muted)}
+.route-price{font-weight:700;color:var(--primary);font-size:0.95rem}
+
+/* FEATURES */
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.feature-card{background:white;border-radius:18px;padding:28px;border:1px solid var(--border);text-align:center;transition:all 0.3s}
+.feature-card:hover{transform:translateY(-4px);border-color:var(--primary);box-shadow:var(--shadow)}
+.feature-icon{width:60px;height:60px;background:linear-gradient(135deg,#E0F2FE,#BAE6FD);border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:1.8rem}
+.feature-title{font-family:var(--font-head);font-size:1.05rem;font-weight:700;margin-bottom:8px}
+.feature-desc{font-size:0.88rem;color:var(--text-muted);line-height:1.6}
+
+/* TESTIMONIALS */
+.testimonials-track{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testimonial-card{background:white;border-radius:18px;padding:24px;border:1px solid var(--border);box-shadow:0 2px 12px rgba(0,0,0,0.06)}
+.stars{color:#F59E0B;font-size:1rem;margin-bottom:12px;letter-spacing:2px}
+.testimonial-text{font-size:0.92rem;color:var(--text-muted);line-height:1.7;margin-bottom:16px;font-style:italic}
+.testimonial-author{display:flex;align-items:center;gap:10px}
+.author-avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#0EA5E9,#0284C7);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:0.9rem}
+.author-name{font-weight:600;font-size:0.88rem}
+.author-city{font-size:0.78rem;color:var(--text-muted)}
+
+/* FAQ */
+.faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.faq-item{background:white;border-radius:14px;border:1px solid var(--border);overflow:hidden}
+.faq-q{width:100%;text-align:left;padding:18px 24px;background:none;border:none;font-family:var(--font-body);font-size:0.95rem;font-weight:600;color:var(--text);cursor:pointer;display:flex;justify-content:space-between;align-items:center;transition:all 0.2s}
+.faq-q:hover{color:var(--primary)}
+.faq-q .faq-icon{font-size:1.2rem;color:var(--primary);transition:transform 0.3s;flex-shrink:0}
+.faq-q.open .faq-icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height 0.3s ease,padding 0.3s}
+.faq-a.open{max-height:200px;padding:0 24px 18px}
+.faq-a p{font-size:0.9rem;color:var(--text-muted);line-height:1.7}
+
+/* PAYMENT */
+.payment-section{background:linear-gradient(135deg,#FEF3C7 0%,#FDE68A 100%);padding:80px 0}
+.payment-card{background:white;border-radius:20px;padding:36px;box-shadow:var(--shadow-lg);max-width:520px;margin:0 auto;text-align:center}
+.upi-id-box{background:var(--bg);border:2px dashed var(--primary);border-radius:12px;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;margin:20px 0;gap:12px}
+.upi-id-text{font-family:monospace;font-size:1.1rem;font-weight:700;color:var(--text)}
+.copy-btn{padding:8px 16px;background:var(--primary-light);color:var(--primary);border:1px solid var(--primary);border-radius:8px;cursor:pointer;font-weight:600;font-size:0.85rem;white-space:nowrap;transition:all 0.2s}
+.copy-btn:hover{background:var(--primary);color:white}
+.payment-methods{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:20px}
+.pay-method{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 18px;background:var(--bg);border-radius:12px;border:1px solid var(--border);font-size:0.8rem;font-weight:600;color:var(--text-muted)}
+.pay-method-icon{font-size:1.6rem}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.contact-info{display:flex;flex-direction:column;gap:20px}
+.contact-item{display:flex;align-items:center;gap:16px;background:white;border-radius:14px;padding:20px;border:1px solid var(--border)}
+.contact-icon{width:48px;height:48px;background:linear-gradient(135deg,#0EA5E9,#0284C7);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0}
+.contact-detail h4{font-weight:700;margin-bottom:4px}
+.contact-detail p{font-size:0.9rem;color:var(--text-muted)}
+.contact-detail a{color:var(--primary);font-weight:600}
+.map-placeholder{background:linear-gradient(135deg,#E0F2FE,#BAE6FD);border-radius:20px;height:300px;display:flex;align-items:center;justify-content:center;font-size:3rem}
+
+/* ADMIN */
+.admin-section{background:#0F172A;color:white;padding:80px 0}
+.admin-panel{background:#1E293B;border-radius:20px;padding:36px}
+.admin-tabs{display:flex;gap:8px;margin-bottom:28px;border-bottom:1px solid #334155;padding-bottom:12px}
+.admin-tab{padding:8px 18px;border-radius:8px;cursor:pointer;font-size:0.88rem;font-weight:600;color:#94A3B8;background:none;border:none;font-family:var(--font-body);transition:all 0.2s}
+.admin-tab.active{background:#0EA5E9;color:white}
+.admin-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:28px}
+.admin-stat{background:#334155;border-radius:12px;padding:20px;text-align:center}
+.admin-stat-num{font-family:var(--font-head);font-size:1.8rem;font-weight:800;color:#0EA5E9}
+.admin-stat-label{font-size:0.82rem;color:#94A3B8;margin-top:4px}
+.admin-table{width:100%;border-collapse:collapse}
+.admin-table th{background:#334155;padding:12px 16px;text-align:left;font-size:0.82rem;color:#94A3B8;font-weight:600}
+.admin-table td{padding:12px 16px;border-bottom:1px solid #334155;font-size:0.88rem;color:#CBD5E1}
+.admin-table tr:hover td{background:#334155}
+.status-badge{display:inline-block;padding:3px 10px;border-radius:50px;font-size:0.75rem;font-weight:600}
+.status-pending{background:rgba(245,158,11,0.2);color:#F59E0B}
+.status-confirmed{background:rgba(34,197,94,0.2);color:#22C55E}
+.status-completed{background:rgba(14,165,233,0.2);color:#0EA5E9}
+
+/* FOOTER */
+.footer{background:#0F172A;color:white;padding:60px 0 24px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.footer-brand{font-family:var(--font-head);font-size:1.3rem;font-weight:800;color:#0EA5E9;margin-bottom:12px}
+.footer-desc{font-size:0.88rem;color:#94A3B8;line-height:1.7}
+.footer-heading{font-weight:700;font-size:0.95rem;color:white;margin-bottom:16px}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:8px}
+.footer-links a{color:#94A3B8;font-size:0.88rem;transition:color 0.2s}
+.footer-links a:hover{color:#0EA5E9}
+.footer-bottom{border-top:1px solid #1E293B;padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:gap}
+.footer-bottom p{font-size:0.85rem;color:#64748B}
+
+/* MODAL/POPUP */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:2000;display:none;align-items:center;justify-content:center;backdrop-filter:blur(4px)}
+.modal-overlay.show{display:flex}
+.modal-box{background:white;border-radius:24px;padding:48px 40px;text-align:center;max-width:440px;width:90%;box-shadow:0 20px 60px rgba(0,0,0,0.25);animation:popIn 0.3s cubic-bezier(0.34,1.56,0.64,1)}
+@keyframes popIn{from{transform:scale(0.7);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-icon{width:80px;height:80px;background:linear-gradient(135deg,#22C55E,#16A34A);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2.5rem;margin:0 auto 20px}
+.modal-title{font-family:var(--font-head);font-size:1.6rem;font-weight:800;margin-bottom:8px}
+.modal-msg{color:var(--text-muted);font-size:0.95rem;line-height:1.6;margin-bottom:24px}
+
+/* MISC */
+.section-divider{height:1px;background:linear-gradient(90deg,transparent,var(--border),transparent);margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-img-box{background:linear-gradient(135deg,#E0F2FE,#BAE6FD);border-radius:20px;height:380px;display:flex;align-items:center;justify-content:center;font-size:5rem;position:relative;overflow:hidden}
+.about-points{display:flex;flex-direction:column;gap:16px;margin-top:24px}
+.about-point{display:flex;align-items:flex-start;gap:12px}
+.about-point-icon{width:28px;height:28px;background:var(--primary-light);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:0.9rem}
+.about-point-text{font-size:0.92rem;color:var(--text-muted);line-height:1.6}
+.about-point-text strong{color:var(--text)}
+.mobile-menu{display:none;position:fixed;top:64px;left:0;right:0;background:white;border-bottom:1px solid var(--border);padding:16px;z-index:999;flex-direction:column;gap:4px;box-shadow:0 8px 24px rgba(0,0,0,0.1)}
+.mobile-menu.open{display:flex}
+.mobile-menu a{display:block;padding:12px 16px;border-radius:10px;font-size:0.95rem;font-weight:500;color:var(--text)}
+.mobile-menu a:hover{background:var(--primary-light);color:var(--primary)}
+.mobile-ctas{display:flex;gap:8px;margin-top:8px}
+
+/* SCROLL ANIMATIONS */
+.fade-up{opacity:0;transform:translateY(30px);transition:all 0.6s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:1024px){
+  .cars-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-links,.nav-ctas{display:none}
+  .hamburger{display:flex}
+  .hero-grid{grid-template-columns:1fr;gap:40px;padding:40px 0}
+  .hero h1{font-size:2.2rem}
+  .taxi-scene{display:none}
+  .form-grid{grid-template-columns:1fr}
+  .form-full,.form-section-title{grid-column:1}
+  .car-grid{grid-template-columns:repeat(2,1fr)}
+  .payment-grid{grid-template-columns:repeat(3,1fr)}
+  .routes-grid{grid-template-columns:1fr}
+  .features-grid{grid-template-columns:1fr}
+  .testimonials-track{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .admin-stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:20px}
+  .cars-grid{grid-template-columns:1fr}
+  .section-title{font-size:1.8rem}
+  .booking-wrapper{padding:24px 20px}
+  .submit-btn{grid-column:1}
+  .car-grid{grid-column:1;grid-template-columns:repeat(2,1fr)}
+  .payment-grid{grid-column:1}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
+      </div>
+      On Track <span>Taxi</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#booking">Book Taxi</a></li>
+      <li><a href="#cars">Our Cars</a></li>
+      <li><a href="#routes">Routes</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-ctas">
+      <a href="tel:+918533932791" class="btn btn-outline" style="padding:8px 14px;font-size:0.85rem">📞 Call Now</a>
+      <a href="https://wa.me/918533932791" class="btn btn-whatsapp" style="padding:8px 14px;font-size:0.85rem" target="_blank">💬 WhatsApp</a>
+    </div>
+    <div class="hamburger" id="ham" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="closeMobile()">🏠 Home</a>
+  <a href="#booking" onclick="closeMobile()">🚕 Book Taxi</a>
+  <a href="#cars" onclick="closeMobile()">🚗 Our Cars</a>
+  <a href="#routes" onclick="closeMobile()">🗺️ Popular Routes</a>
+  <a href="#services" onclick="closeMobile()">⭐ Services</a>
+  <a href="#about" onclick="closeMobile()">ℹ️ About Us</a>
+  <a href="#faq" onclick="closeMobile()">❓ FAQ</a>
+  <a href="#contact" onclick="closeMobile()">📞 Contact</a>
+  <div class="mobile-ctas">
+    <a href="tel:+918533932791" class="btn btn-primary" style="flex:1;justify-content:center">📞 Call</a>
+    <a href="https://wa.me/918533932791" class="btn btn-whatsapp" style="flex:1;justify-content:center" target="_blank">💬 WhatsApp</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-badge">🟢 24/7 Available — Book Anytime, Anywhere</div>
+        <h1>Book Safe &amp; Comfortable <span class="highlight">Taxi Across India</span></h1>
+        <p>Affordable, safe, reliable &amp; professional taxi booking service. Trusted by thousands of happy customers for intercity &amp; outstation travel.</p>
+        <div class="hero-btns">
+          <a href="#booking" class="btn btn-primary btn-lg">🚕 Book Taxi Now</a>
+          <a href="tel:+918533932791" class="btn btn-accent btn-lg">📞 Call Now</a>
+          <a href="https://wa.me/918533932791" class="btn btn-whatsapp btn-lg" target="_blank">💬 WhatsApp</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><div class="stat-num">15K+</div><div class="stat-label">Happy Customers</div></div>
+          <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Routes Covered</div></div>
+          <div class="stat"><div class="stat-num">8+</div><div class="stat-label">Car Types</div></div>
+          <div class="stat"><div class="stat-num">24/7</div><div class="stat-label">Support</div></div>
+        </div>
+        <div class="trust-badges">
+          <div class="trust-badge">✅ Verified Drivers</div>
+          <div class="trust-badge">🛡️ Safe Ride</div>
+          <div class="trust-badge">📍 GPS Enabled</div>
+          <div class="trust-badge">💰 Best Prices</div>
+        </div>
+      </div>
+      <div class="taxi-scene">
+        <div class="road">
+          <div class="taxi-3d">
+            <svg viewBox="0 0 300 180" width="300" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="taxiBody" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#FBBF24"/>
+                  <stop offset="100%" stop-color="#F59E0B"/>
+                </linearGradient>
+                <linearGradient id="roofGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#FDE68A"/>
+                  <stop offset="100%" stop-color="#FCD34D"/>
+                </linearGradient>
+              </defs>
+              <!-- Shadow -->
+              <ellipse cx="150" cy="165" rx="110" ry="10" fill="rgba(0,0,0,0.12)"/>
+              <!-- Body -->
+              <rect x="30" y="90" width="240" height="60" rx="8" fill="url(#taxiBody)"/>
+              <!-- Roof -->
+              <path d="M80 90 Q90 55 110 50 L190 50 Q210 55 220 90 Z" fill="url(#roofGrad)"/>
+              <!-- Windows -->
+              <path d="M90 88 Q95 62 108 58 L145 58 L145 88 Z" fill="#BAE6FD" opacity="0.8"/>
+              <path d="M150 58 L192 58 Q205 62 210 88 L150 88 Z" fill="#BAE6FD" opacity="0.8"/>
+              <!-- Door lines -->
+              <line x1="148" y1="90" x2="148" y2="150" stroke="#D97706" stroke-width="1.5"/>
+              <!-- Wheels -->
+              <circle cx="80" cy="152" r="22" fill="#1E293B"/>
+              <circle cx="80" cy="152" r="13" fill="#334155"/>
+              <circle cx="80" cy="152" r="5" fill="#64748B"/>
+              <circle cx="220" cy="152" r="22" fill="#1E293B"/>
+              <circle cx="220" cy="152" r="13" fill="#334155"/>
+              <circle cx="220" cy="152" r="5" fill="#64748B"/>
+              <!-- Headlights -->
+              <rect x="20" y="108" width="18" height="10" rx="3" fill="#FEF3C7"/>
+              <rect x="262" y="108" width="18" height="10" rx="3" fill="#FEF08A"/>
+              <!-- Taxi sign -->
+              <rect x="130" y="42" width="40" height="14" rx="4" fill="#0EA5E9"/>
+              <text x="150" y="53" font-family="Arial" font-size="9" fill="white" text-anchor="middle" font-weight="bold">TAXI</text>
+              <!-- Stripes -->
+              <rect x="30" y="118" width="240" height="6" rx="0" fill="#D97706" opacity="0.4"/>
+            </svg>
+          </div>
+          <div class="floating-card fc-1">
+            <div class="fc-dot" style="background:#22C55E"></div>
+            <div><div style="color:#0F172A">Booking Confirmed!</div><div style="color:#64748B;font-weight:400;font-size:0.75rem">Agra → Delhi Airport</div></div>
+          </div>
+          <div class="floating-card fc-2">
+            <div class="fc-dot" style="background:#F59E0B"></div>
+            <div><div style="color:#0F172A">Driver On Way</div><div style="color:#64748B;font-weight:400;font-size:0.75rem">ETA: 8 minutes</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING FORM -->
+<section class="booking-section" id="booking">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:32px">
+      <div class="section-tag" style="background:rgba(255,255,255,0.2);color:white">Instant Booking</div>
+      <h2 style="font-family:var(--font-head);font-size:2.2rem;font-weight:800;color:white;margin-bottom:8px">Book Your Taxi Now</h2>
+      <p style="color:rgba(255,255,255,0.8)">Fill the form below and we'll confirm your booking within minutes</p>
+    </div>
+    <div class="booking-wrapper">
+      <form id="bookingForm" onsubmit="submitBooking(event)">
+        <div class="form-grid">
+          <div class="form-section-title">👤 Customer Details</div>
+          <div class="form-group">
+            <label class="form-label">Full Name *</label>
+            <input type="text" class="form-input" id="custName" placeholder="Enter your full name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Mobile Number *</label>
+            <input type="tel" class="form-input" id="custPhone" placeholder="+91 XXXXXXXXXX" required>
+          </div>
+          <div class="form-group form-full">
+            <label class="form-label">Email Address (Optional)</label>
+            <input type="email" class="form-input" id="custEmail" placeholder="your@email.com">
+          </div>
+
+          <div class="form-section-title">📍 Pickup Location</div>
+          <div class="form-group">
+            <label class="form-label">Pickup State *</label>
+            <select class="form-select" id="pickupState" onchange="loadCities('pickup')" required>
+              <option value="">Select State</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Pickup City *</label>
+            <div class="search-dropdown">
+              <input type="text" class="form-input" id="pickupCityInput" placeholder="Type to search city..." autocomplete="off" oninput="filterCities('pickup')" required>
+              <input type="hidden" id="pickupCity">
+              <div class="suggestions-list" id="pickupSuggestions"></div>
+            </div>
+          </div>
+          <div class="form-group form-full">
+            <label class="form-label">Pickup Address *</label>
+            <input type="text" class="form-input" id="pickupAddress" placeholder="Hotel name, landmark, or full address" required>
+          </div>
+
+          <div class="form-section-title">🏁 Drop Location</div>
+          <div class="form-group">
+            <label class="form-label">Drop State *</label>
+            <select class="form-select" id="dropState" onchange="loadCities('drop')" required>
+              <option value="">Select State</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Drop City *</label>
+            <div class="search-dropdown">
+              <input type="text" class="form-input" id="dropCityInput" placeholder="Type to search city..." autocomplete="off" oninput="filterCities('drop')" required>
+              <input type="hidden" id="dropCity">
+              <div class="suggestions-list" id="dropSuggestions"></div>
+            </div>
+          </div>
+          <div class="form-group form-full">
+            <label class="form-label">Drop Address (Optional)</label>
+            <input type="text" class="form-input" id="dropAddress" placeholder="Hotel name, landmark, or full address">
+          </div>
+
+          <div class="form-section-title">🗓️ Travel Details</div>
+          <div class="form-group">
+            <label class="form-label">Pickup Date *</label>
+            <input type="date" class="form-input" id="travelDate" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Pickup Time *</label>
+            <input type="time" class="form-input" id="travelTime" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Trip Type *</label>
+            <select class="form-select" id="tripType" required>
+              <option value="">Select Trip Type</option>
+              <option value="One Way">One Way</option>
+              <option value="Round Trip">Round Trip</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Number of Passengers *</label>
+            <select class="form-select" id="passengers" required>
+              <option value="">Select</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8</option>
+              <option>9+</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Number of Bags/Luggage</label>
+            <select class="form-select" id="luggage">
+              <option value="0">No Luggage</option>
+              <option value="1">1 Bag</option><option value="2">2 Bags</option>
+              <option value="3">3 Bags</option><option value="4+">4+ Bags</option>
+            </select>
+          </div>
+
+          <div class="form-section-title">🚗 Select Your Car</div>
+          <div class="car-grid">
+            <div class="car-option"><input type="radio" name="carType" id="c1" value="Swift Dzire"><label class="car-label" for="c1"><span class="car-icon">🚕</span>Swift Dzire<br><small style="color:#64748B">4 Seater</small></label></div>
+            <div class="car-option"><input type="radio" name="carType" id="c2" value="Ertiga"><label class="car-label" for="c2"><span class="car-icon">🚗</span>Ertiga<br><small style="color:#64748B">6 Seater</small></label></div>
+            <div class="car-option"><input type="radio" name="carType" id="c3" value="Innova"><label class="car-label" for="c3"><span class="car-icon">🛻</span>Innova<br><small style="color:#64748B">7 Seater</small></label></div>
+            <div class="car-option"><input type="radio" name="carType" id="c4" value="Innova Crysta"><label class="car-label" for="c4"><span class="car-icon">✨</span>Innova Crysta<br><small style="color:#64748B">7 Seater</small></label></div>
+            <div class="car-option"><input type="radio" name="carType" id="c5" value="SUV"><label class="car-label" for="c5"><span class="car-icon">🚙</span>SUV<br><small style="color:#64748B">7 Seater</small></label></div>
+            <div class="car-option"><input type="radio" name="carType" id="c6" value="Sedan"><label class="car-label" for="c6"><span class="car-icon">🏎️</span>Sedan<br><small style="color:#64748B">4 Seater</small></label></div>
+            <div class="car-option"><input type="radio" name="carType" id="c7" value="Tempo Traveller"><label class="car-label" for="c7"><span class="car-icon">🚐</span>Tempo Traveller<br><small style="color:#64748B">12-14 Seater</small></label></div>
+            <div class="car-option"><input type="radio" name="carType" id="c8" value="Luxury Car"><label class="car-label" for="c8"><span class="car-icon">👑</span>Luxury Car<br><small style="color:#64748B">4 Seater</small></label></div>
+          </div>
+
+          <div class="form-section-title">💳 Payment Method</div>
+          <div class="payment-grid">
+            <div class="pay-option"><input type="radio" name="payMethod" id="p1" value="PhonePe" checked><label class="pay-label" for="p1"><span class="pay-method-icon">📱</span>PhonePe</label></div>
+            <div class="pay-option"><input type="radio" name="payMethod" id="p2" value="Google Pay"><label class="pay-label" for="p2"><span class="pay-method-icon">🔵</span>Google Pay</label></div>
+            <div class="pay-option"><input type="radio" name="payMethod" id="p3" value="UPI"><label class="pay-label" for="p3"><span class="pay-method-icon">₹</span>UPI</label></div>
+            <div class="pay-option"><input type="radio" name="payMethod" id="p4" value="Bank Transfer"><label class="pay-label" for="p4"><span class="pay-method-icon">🏦</span>Bank Transfer</label></div>
+            <div class="pay-option"><input type="radio" name="payMethod" id="p5" value="Cash"><label class="pay-label" for="p5"><span class="pay-method-icon">💵</span>Cash</label></div>
+          </div>
+
+          <div class="form-group form-full">
+            <label class="form-label">Special Notes / Instructions</label>
+            <textarea class="form-textarea" id="specialNotes" placeholder="Any special requirements, preferred pickup point, accessibility needs..."></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">🚕 Confirm Booking — Send to WhatsApp</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FARE CALCULATOR -->
+<section class="section" id="fare">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Smart Fare Estimator</div>
+      <h2 class="section-title">Calculate Your Fare</h2>
+      <p class="section-sub">Get an instant fare estimate before booking</p>
+    </div>
+    <div class="fare-calculator">
+      <div class="form-grid">
+        <div class="form-group">
+          <label class="form-label">From City</label>
+          <input type="text" class="form-input" id="fareFrom" placeholder="Enter pickup city">
+        </div>
+        <div class="form-group">
+          <label class="form-label">To City</label>
+          <input type="text" class="form-input" id="fareTo" placeholder="Enter drop city">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Car Type</label>
+          <select class="form-select" id="fareCarType">
+            <option value="dzire">Swift Dzire — ₹13/km</option>
+            <option value="ertiga">Ertiga — ₹15/km</option>
+            <option value="innova">Innova — ₹17/km</option>
+            <option value="crysta">Innova Crysta — ₹20/km</option>
+            <option value="suv">SUV — ₹18/km</option>
+            <option value="sedan">Sedan — ₹14/km</option>
+            <option value="tempo">Tempo Traveller — ₹25/km</option>
+            <option value="luxury">Luxury Car — ₹35/km</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Distance (km) — Enter manually if known</label>
+          <input type="number" class="form-input" id="fareKm" placeholder="e.g. 240" min="1">
+        </div>
+        <div class="form-group form-full">
+          <button type="button" class="submit-btn" onclick="calculateFare()" style="margin-top:8px">🧮 Calculate Fare</button>
+        </div>
+      </div>
+      <div class="fare-result" id="fareResult">
+        <h3 style="font-family:var(--font-head);font-size:1.2rem;font-weight:700;margin-bottom:16px;color:var(--primary)">📊 Fare Estimate</h3>
+        <div class="fare-row"><span>Route</span><span id="fareRoute">—</span></div>
+        <div class="fare-row"><span>Distance</span><span id="fareDistance">—</span></div>
+        <div class="fare-row"><span>Car Type</span><span id="fareCarName">—</span></div>
+        <div class="fare-row"><span>Base Fare</span><span id="fareBase">—</span></div>
+        <div class="fare-row"><span>Driver Allowance</span><span id="fareDA">—</span></div>
+        <div class="fare-row"><span style="font-weight:700;color:var(--text)">Estimated Total</span><span id="fareTotal">—</span></div>
+        <p style="font-size:0.8rem;color:var(--text-muted);margin-top:12px">* Toll charges extra. Final price confirmed on booking.</p>
+        <a href="#booking" class="btn btn-primary" style="margin-top:16px;display:inline-flex">🚕 Book Now at This Rate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR CARS -->
+<section class="section section-alt" id="cars">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Fleet</div>
+      <h2 class="section-title">Our Premium Cars</h2>
+      <p class="section-sub">Choose from our wide range of well-maintained, AC vehicles</p>
+    </div>
+    <div class="cars-grid">
+      <div class="car-card fade-up">
+        <div style="font-size:4rem;margin-bottom:12px;text-align:center">🚕</div>
+        <div class="car-name">Swift Dzire</div>
+        <div class="car-specs">
+          <span class="car-spec">👥 4 Seater</span>
+          <span class="car-spec">❄️ AC</span>
+          <span class="car-spec">🧳 2 Bags</span>
+        </div>
+        <div class="car-price">₹13<span>/km onwards</span></div>
+        <button class="car-book-btn" onclick="bookCar('Swift Dzire')">Book Swift Dzire</button>
+      </div>
+      <div class="car-card fade-up">
+        <div style="font-size:4rem;margin-bottom:12px;text-align:center">🚗</div>
+        <div class="car-name">Ertiga</div>
+        <div class="car-specs">
+          <span class="car-spec">👥 6 Seater</span>
+          <span class="car-spec">❄️ AC</span>
+          <span class="car-spec">🧳 3 Bags</span>
+        </div>
+        <div class="car-price">₹15<span>/km onwards</span></div>
+        <button class="car-book-btn" onclick="bookCar('Ertiga')">Book Ertiga</button>
+      </div>
+      <div class="car-card fade-up">
+        <div style="font-size:4rem;margin-bottom:12px;text-align:center">🛻</div>
+        <div class="car-name">Innova</div>
+        <div class="car-specs">
+          <span class="car-spec">👥 7 Seater</span>
+          <span class="car-spec">❄️ AC</span>
+          <span class="car-spec">🧳 4 Bags</span>
+        </div>
+        <div class="car-price">₹17<span>/km onwards</span></div>
+        <button class="car-book-btn" onclick="bookCar('Innova')">Book Innova</button>
+      </div>
+      <div class="car-card fade-up">
+        <div style="font-size:4rem;margin-bottom:12px;text-align:center">✨</div>
+        <div class="car-name">Innova Crysta</div>
+        <div class="car-specs">
+          <span class="car-spec">👥 7 Seater</span>
+          <span class="car-spec">❄️ AC</span>
+          <span class="car-spec">🧳 4 Bags</span>
+        </div>
+        <div class="car-price">₹20<span>/km onwards</span></div>
+        <button class="car-book-btn" onclick="bookCar('Innova Crysta')">Book Innova Crysta</button>
+      </div>
+      <div class="car-card fade-up">
+        <div style="font-size:4rem;margin-bottom:12px;text-align:center">🚙</div>
+        <div class="car-name">SUV</div>
+        <div class="car-specs">
+          <span class="car-spec">👥 7 Seater</span>
+          <span class="car-spec">❄️ AC</span>
+          <span class="car-spec">🧳 4 Bags</span>
+        </div>
+        <div class="car-price">₹18<span>/km onwards</span></div>
+        <button class="car-book-btn" onclick="bookCar('SUV')">Book SUV</button>
+      </div>
+      <div class="car-card fade-up">
+        <div style="font-size:4rem;margin-bottom:12px;text-align:center">🏎️</div>
+        <div class="car-name">Sedan</div>
+        <div class="car-specs">
+          <span class="car-spec">👥 4 Seater</span>
+          <span class="car-spec">❄️ AC</span>
+          <span class="car-spec">🧳 2 Bags</span>
+        </div>
+        <div class="car-price">₹14<span>/km onwards</span></div>
+        <button class="car-book-btn" onclick="bookCar('Sedan')">Book Sedan</button>
+      </div>
+      <div class="car-card fade-up">
+        <div style="font-size:4rem;margin-bottom:12px;text-align:center">🚐</div>
+        <div class="car-name">Tempo Traveller</div>
+        <div class="car-specs">
+          <span class="car-spec">👥 12-14 Seater</span>
+          <span class="car-spec">❄️ AC</span>
+          <span class="car-spec">🧳 Large</span>
+        </div>
+        <div class="car-price">₹25<span>/km onwards</span></div>
+        <button class="car-book-btn" onclick="bookCar('Tempo Traveller')">Book Tempo</button>
+      </div>
+      <div class="car-card fade-up">
+        <div style="font-size:4rem;margin-bottom:12px;text-align:center">👑</div>
+        <div class="car-name">Luxury Car</div>
+        <div class="car-specs">
+          <span class="car-spec">👥 4 Seater</span>
+          <span class="car-spec">❄️ AC</span>
+          <span class="car-spec">🌟 Premium</span>
+        </div>
+        <div class="car-price">₹35<span>/km onwards</span></div>
+        <button class="car-book-btn" onclick="bookCar('Luxury Car')">Book Luxury</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POPULAR ROUTES -->
+<section class="section" id="routes">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Popular Routes</div>
+      <h2 class="section-title">Most Booked Routes</h2>
+      <p class="section-sub">Instant outstation taxi from Agra to anywhere in India</p>
+    </div>
+    <div class="routes-grid">
+      <div class="route-card fade-up" onclick="bookRoute('Agra','Mathura')">
+        <div class="route-from-to"><span class="route-city">Agra</span><span class="route-arrow">→</span><span class="route-city">Mathura</span></div>
+        <div class="route-info"><div class="route-dist">~58 km</div><div class="route-price">from ₹754</div></div>
+      </div>
+      <div class="route-card fade-up" onclick="bookRoute('Agra','Vrindavan')">
+        <div class="route-from-to"><span class="route-city">Agra</span><span class="route-arrow">→</span><span class="route-city">Vrindavan</span></div>
+        <div class="route-info"><div class="route-dist">~70 km</div><div class="route-price">from ₹910</div></div>
+      </div>
+      <div class="route-card fade-up" onclick="bookRoute('Agra','Delhi')">
+        <div class="route-from-to"><span class="route-city">Agra</span><span class="route-arrow">→</span><span class="route-city">Delhi</span></div>
+        <div class="route-info"><div class="route-dist">~210 km</div><div class="route-price">from ₹2730</div></div>
+      </div>
+      <div class="route-card fade-up" onclick="bookRoute('Agra','Delhi Airport')">
+        <div class="route-from-to"><span class="route-city">Agra</span><span class="route-arrow">→</span><span class="route-city">Delhi Airport</span></div>
+        <div class="route-info"><div class="route-dist">~220 km</div><div class="route-price">from ₹2860</div></div>
+      </div>
+      <div class="route-card fade-up" onclick="bookRoute('Agra','Noida')">
+        <div class="route-from-to"><span class="route-city">Agra</span><span class="route-arrow">→</span><span class="route-city">Noida</span></div>
+        <div class="route-info"><div class="route-dist">~195 km</div><div class="route-price">from ₹2535</div></div>
+      </div>
+      <div class="route-card fade-up" onclick="bookRoute('Agra','Gurgaon')">
+        <div class="route-from-to"><span class="route-city">Agra</span><span class="route-arrow">→</span><span class="route-city">Gurgaon</span></div>
+        <div class="route-info"><div class="route-dist">~225 km</div><div class="route-price">from ₹2925</div></div>
+      </div>
+      <div class="route-card fade-up" onclick="bookRoute('Agra','Jaipur')">
+        <div class="route-from-to"><span class="route-city">Agra</span><span class="route-arrow">→</span><span class="route-city">Jaipur</span></div>
+        <div class="route-info"><div class="route-dist">~240 km</div><div class="route-price">from ₹3120</div></div>
+      </div>
+      <div class="route-card fade-up" onclick="bookRoute('Agra','Lucknow')">
+        <div class="route-from-to"><span class="route-city">Agra</span><span class="route-arrow">→</span><span class="route-city">Lucknow</span></div>
+        <div class="route-info"><div class="route-dist">~335 km</div><div class="route-price">from ₹4355</div></div>
+      </div>
+      <div class="route-card fade-up" onclick="bookRoute('Agra','Haridwar')">
+        <div class="route-from-to"><span class="route-city">Agra</span><span class="route-arrow">→</span><span class="route-city">Haridwar</span></div>
+        <div class="route-info"><div class="route-dist">~290 km</div><div class="route-price">from ₹3770</div></div>
+      </div>
+      <div class="route-card fade-up" onclick="bookRoute('Agra','Chandigarh')">
+        <div class="route-from-to"><span class="route-city">Agra</span><span class="route-arrow">→</span><span class="route-city">Chandigarh</span></div>
+        <div class="route-info"><div class="route-dist">~390 km</div><div class="route-price">from ₹5070</div></div>
+      </div>
+      <div class="route-card fade-up" onclick="bookRoute('Agra','Manali')">
+        <div class="route-from-to"><span class="route-city">Agra</span><span class="route-arrow">→</span><span class="route-city">Manali</span></div>
+        <div class="route-info"><div class="route-dist">~690 km</div><div class="route-price">from ₹8970</div></div>
+      </div>
+      <div class="route-card fade-up" style="background:linear-gradient(135deg,#E0F2FE,#BAE6FD);border-color:var(--primary)" onclick="location.href='#booking'">
+        <div class="route-from-to"><span class="route-city" style="color:var(--primary)">🌍 All India</span><span class="route-arrow">→</span><span class="route-city" style="color:var(--primary)">Any City</span></div>
+        <div class="route-info"><div class="route-dist">Custom Route</div><div class="route-price" style="color:var(--primary)">Get Quote</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES / SERVICES -->
+<section class="section section-alt" id="services">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Why Choose Us</div>
+      <h2 class="section-title">Premium Taxi Service</h2>
+      <p class="section-sub">Everything you need for a safe, comfortable journey</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card fade-up"><div class="feature-icon">🕐</div><h3 class="feature-title">24/7 Support</h3><p class="feature-desc">Round-the-clock customer support and booking assistance for all your travel needs.</p></div>
+      <div class="feature-card fade-up"><div class="feature-icon">👨‍✈️</div><h3 class="feature-title">Professional Drivers</h3><p class="feature-desc">Verified, licensed, experienced drivers with excellent knowledge of routes across India.</p></div>
+      <div class="feature-card fade-up"><div class="feature-icon">📍</div><h3 class="feature-title">GPS Enabled</h3><p class="feature-desc">All vehicles equipped with GPS for real-time tracking and precise navigation.</p></div>
+      <div class="feature-card fade-up"><div class="feature-icon">🛡️</div><h3 class="feature-title">100% Safe Ride</h3><p class="feature-desc">Sanitized vehicles, verified drivers, emergency support. Your safety is our priority.</p></div>
+      <div class="feature-card fade-up"><div class="feature-icon">✨</div><h3 class="feature-title">Clean Cars</h3><p class="feature-desc">Well-maintained, sanitized and air-conditioned cars for a fresh, comfortable ride.</p></div>
+      <div class="feature-card fade-up"><div class="feature-icon">💰</div><h3 class="feature-title">Affordable Price</h3><p class="feature-desc">Best-in-market rates with no hidden charges. Transparent pricing for all routes.</p></div>
+      <div class="feature-card fade-up"><div class="feature-icon">⚡</div><h3 class="feature-title">Instant Booking</h3><p class="feature-desc">Book in under 2 minutes via form, WhatsApp, or call. Confirmation within minutes.</p></div>
+      <div class="feature-card fade-up"><div class="feature-icon">👑</div><h3 class="feature-title">Luxury Experience</h3><p class="feature-desc">Premium car options for a luxurious, comfortable long-distance travel experience.</p></div>
+      <div class="feature-card fade-up"><div class="feature-icon">⏰</div><h3 class="feature-title">On-Time Pickup</h3><p class="feature-desc">Punctual drivers who respect your time. We are always at your pickup location on time.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PAYMENT SECTION -->
+<section class="payment-section" id="payment">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag" style="background:rgba(245,158,11,0.2);color:#92400E">Secure Payment</div>
+      <h2 class="section-title">Pay Securely via UPI</h2>
+      <p class="section-sub">Multiple payment options for your convenience</p>
+    </div>
+    <div class="payment-card">
+      <div style="font-size:3rem;margin-bottom:12px">💳</div>
+      <h3 style="font-family:var(--font-head);font-size:1.4rem;font-weight:800;margin-bottom:8px">On Track Taxi</h3>
+      <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:4px">Pay via any UPI app</p>
+      <div class="upi-id-box">
+        <span class="upi-id-text">8533932791@ybl</span>
+        <button class="copy-btn" onclick="copyUPI()">📋 Copy UPI</button>
+      </div>
+      <p style="font-size:0.82rem;color:var(--text-muted)">Or scan QR code in any UPI app</p>
+      <div style="margin:16px auto;width:140px;height:140px;background:white;border:2px solid var(--border);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px">
+        <div style="font-size:2.5rem">📱</div>
+        <div style="font-size:0.7rem;color:var(--text-muted);text-align:center">Scan with<br>PhonePe / GPay</div>
+      </div>
+      <div class="payment-methods">
+        <div class="pay-method"><div class="pay-method-icon">📱</div>PhonePe</div>
+        <div class="pay-method"><div class="pay-method-icon">🔵</div>Google Pay</div>
+        <div class="pay-method"><div class="pay-method-icon">₹</div>Any UPI</div>
+        <div class="pay-method"><div class="pay-method-icon">🏦</div>Bank Transfer</div>
+        <div class="pay-method"><div class="pay-method-icon">💵</div>Cash</div>
+      </div>
+      <p style="margin-top:16px;font-size:0.82rem;color:#22C55E;font-weight:600">🔒 100% Secure Payments</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-box">
+        <div style="text-align:center">
+          <div style="font-size:6rem">🚕</div>
+          <div style="font-family:var(--font-head);font-size:1.8rem;font-weight:800;color:var(--primary);margin-top:8px">On Track Taxi</div>
+          <div style="color:var(--text-muted);font-size:0.9rem">Trusted Since 2018</div>
+        </div>
+      </div>
+      <div>
+        <div class="section-tag">About Us</div>
+        <h2 class="section-title" style="text-align:left">India's Most Trusted Taxi Service</h2>
+        <p style="color:var(--text-muted);line-height:1.7;margin-bottom:20px">On Track Taxi is a professional outstation and intercity cab booking service operating across India. We connect passengers with verified, professional drivers for safe, comfortable, and affordable travel.</p>
+        <div class="about-points">
+          <div class="about-point"><div class="about-point-icon">✅</div><div class="about-point-text"><strong>15,000+ happy customers</strong> served across India with 5-star reviews and top ratings.</div></div>
+          <div class="about-point"><div class="about-point-icon">🗺️</div><div class="about-point-text"><strong>Pan-India coverage</strong> — from metro cities to tier 2, tier 3, tourist destinations and airports.</div></div>
+          <div class="about-point"><div class="about-point-icon">👨‍✈️</div><div class="about-point-text"><strong>Verified, trained drivers</strong> with police verification, license check, and safety training.</div></div>
+          <div class="about-point"><div class="about-point-icon">💰</div><div class="about-point-text"><strong>Transparent pricing</strong> — no hidden charges, no surge pricing. Fixed fair rates for all routes.</div></div>
+        </div>
+        <div style="display:flex;gap:12px;margin-top:28px;flex-wrap:wrap">
+          <a href="tel:+918533932791" class="btn btn-primary btn-lg">📞 Call Us Now</a>
+          <a href="https://wa.me/918533932791" class="btn btn-whatsapp btn-lg" target="_blank">💬 WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Reviews</div>
+      <h2 class="section-title">What Customers Say</h2>
+      <p class="section-sub">Trusted by thousands of happy travellers across India</p>
+    </div>
+    <div class="testimonials-track">
+      <div class="testimonial-card fade-up">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Excellent service! Booked Agra to Delhi airport cab. Driver arrived on time, car was clean, AC was perfect. Will definitely book again!"</p>
+        <div class="testimonial-author"><div class="author-avatar">RK</div><div><div class="author-name">Rajesh Kumar</div><div class="author-city">Delhi</div></div></div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Booked Innova Crysta for family trip Agra to Jaipur. Comfortable ride, courteous driver, very reasonable price. Highly recommended!"</p>
+        <div class="testimonial-author"><div class="author-avatar">PS</div><div><div class="author-name">Priya Sharma</div><div class="author-city">Noida</div></div></div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Booked via WhatsApp, got confirmation in 5 minutes. Driver was professional and on time. Best taxi service in Agra. Thank you On Track Taxi!"</p>
+        <div class="testimonial-author"><div class="author-avatar">AM</div><div><div class="author-name">Amit Mishra</div><div class="author-city">Agra</div></div></div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Used their Tempo Traveller for a group trip to Haridwar. Spacious, clean, AC, and the driver was fantastic. Perfect 10/10!"</p>
+        <div class="testimonial-author"><div class="author-avatar">SG</div><div><div class="author-name">Sunil Gupta</div><div class="author-city">Mathura</div></div></div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Night pickup from Agra to Lucknow, driver was punctual and safe. Got real-time updates. Affordable pricing. Trust this service completely!"</p>
+        <div class="testimonial-author"><div class="author-avatar">NV</div><div><div class="author-name">Nisha Verma</div><div class="author-city">Lucknow</div></div></div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Airport pickup perfectly timed. Driver tracked my flight and was waiting at arrivals. Clean car, helpful driver. Best experience ever!"</p>
+        <div class="testimonial-author"><div class="author-avatar">VT</div><div><div class="author-name">Vikram Tiwari</div><div class="author-city">Kanpur</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">FAQ</div>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-sub">Everything you need to know before booking</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFAQ(this)">How do I book a cab with On Track Taxi? <span class="faq-icon">+</span></button><div class="faq-a"><p>You can book through our online form above, by calling +91 8533932791, or via WhatsApp at the same number. We confirm bookings within minutes.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFAQ(this)">Do you provide all-India outstation taxi service? <span class="faq-icon">+</span></button><div class="faq-a"><p>Yes! We provide intercity and outstation taxi service across all states and cities in India. Any city to any city across India.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFAQ(this)">What are your cab rates? <span class="faq-icon">+</span></button><div class="faq-a"><p>Rates start from ₹13/km for Swift Dzire. Pricing varies by car type and route. Use our Fare Calculator above for an estimate. All rates are transparent with no hidden charges.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFAQ(this)">How do I pay for the cab? <span class="faq-icon">+</span></button><div class="faq-a"><p>We accept PhonePe, Google Pay, any UPI (UPI ID: 8533932791@ybl), Bank Transfer, and Cash. Pay as per your convenience.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFAQ(this)">Are toll charges included in the fare? <span class="faq-icon">+</span></button><div class="faq-a"><p>Toll and state tax charges are extra and will be borne by the customer. These are paid directly at toll booths. This is clearly communicated at booking time.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFAQ(this)">How early should I book? <span class="faq-icon">+</span></button><div class="faq-a"><p>We recommend booking at least 2-4 hours in advance for local trips and 24 hours for long-distance outstation travel. For early morning (2-5 AM) pickups, please book a day in advance.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFAQ(this)">Is night travel safe with On Track Taxi? <span class="faq-icon">+</span></button><div class="faq-a"><p>Absolutely. Our drivers are verified and experienced with night travel. All vehicles are GPS-enabled, and we have 24/7 monitoring for all trips.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFAQ(this)">Can I cancel or change my booking? <span class="faq-icon">+</span></button><div class="faq-a"><p>Yes. Contact us via call or WhatsApp to cancel or modify your booking. Cancellations made 6+ hours before pickup are free of charge.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section-alt" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Contact</div>
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-sub">We're available 24/7 for bookings and queries</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div class="contact-detail"><h4>Phone / Call</h4><p><a href="tel:+918533932791">+91 8533932791</a></p><p style="font-size:0.82rem;color:var(--text-muted)">Available 24/7</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">💬</div>
+          <div class="contact-detail"><h4>WhatsApp</h4><p><a href="https://wa.me/918533932791" target="_blank">+91 8533932791</a></p><p style="font-size:0.82rem;color:var(--text-muted)">Quick booking via WhatsApp</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">💳</div>
+          <div class="contact-detail"><h4>UPI Payment</h4><p style="font-family:monospace;font-weight:700">8533932791@ybl</p><p style="font-size:0.82rem;color:var(--text-muted)">PhonePe / Google Pay / Any UPI</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🚕</div>
+          <div class="contact-detail"><h4>On Track Taxi</h4><p>Professional Cab Booking Service</p><p style="font-size:0.82rem;color:var(--text-muted)">All India Coverage — 24/7</p></div>
+        </div>
+        <div style="display:flex;gap:12px">
+          <a href="tel:+918533932791" class="btn btn-primary btn-lg" style="flex:1;justify-content:center">📞 Call Now</a>
+          <a href="https://wa.me/918533932791" class="btn btn-whatsapp btn-lg" style="flex:1;justify-content:center" target="_blank">💬 WhatsApp</a>
+        </div>
+      </div>
+      <div>
+        <div class="map-placeholder">
+          <div style="text-align:center">
+            <div style="font-size:4rem">🗺️</div>
+            <div style="font-family:var(--font-head);font-size:1.2rem;font-weight:700;color:var(--primary);margin-top:8px">Pan-India Service</div>
+            <div style="color:var(--text-muted);margin-top:4px">From Agra to anywhere in India</div>
+            <a href="https://wa.me/918533932791?text=Hello! I want to book a taxi." target="_blank" class="btn btn-whatsapp" style="margin-top:16px">💬 Book on WhatsApp</a>
+          </div>
+        </div>
+        <div style="margin-top:20px;background:white;border-radius:16px;padding:24px;border:1px solid var(--border)">
+          <h3 style="font-family:var(--font-head);font-size:1.1rem;font-weight:700;margin-bottom:16px">Send Us a Quick Message</h3>
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <input type="text" class="form-input" id="contactName" placeholder="Your Name">
+            <input type="tel" class="form-input" id="contactPhone" placeholder="Your Phone Number">
+            <textarea class="form-textarea" id="contactMsg" placeholder="Your message..." style="min-height:80px"></textarea>
+            <button class="btn btn-whatsapp" style="width:100%;justify-content:center;padding:12px" onclick="sendContactWA()">💬 Send on WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADMIN DASHBOARD -->
+<section class="admin-section" id="admin">
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:28px">
+      <div>
+        <div style="color:#94A3B8;font-size:0.85rem;margin-bottom:4px">🔐 Admin Panel</div>
+        <h2 style="font-family:var(--font-head);font-size:1.8rem;font-weight:800;color:white">Booking Dashboard</h2>
+      </div>
+      <button onclick="toggleAdmin()" style="background:#334155;border:none;color:#94A3B8;padding:8px 16px;border-radius:8px;cursor:pointer;font-family:var(--font-body)">Toggle Panel</button>
+    </div>
+    <div class="admin-panel" id="adminPanel">
+      <div class="admin-stats">
+        <div class="admin-stat"><div class="admin-stat-num" id="totalBookings">0</div><div class="admin-stat-label">Total Bookings</div></div>
+        <div class="admin-stat"><div class="admin-stat-num" id="pendingBookings">0</div><div class="admin-stat-label">Pending</div></div>
+        <div class="admin-stat"><div class="admin-stat-num" id="confirmedBookings">0</div><div class="admin-stat-label">Confirmed</div></div>
+        <div class="admin-stat"><div class="admin-stat-num" id="completedBookings">0</div><div class="admin-stat-label">Completed</div></div>
+      </div>
+      <div style="display:flex;gap:12px;margin-bottom:20px">
+        <input type="text" class="form-input" id="adminSearch" placeholder="🔍 Search bookings..." style="flex:1;background:#334155;border-color:#475569;color:white" oninput="filterBookings()">
+        <select class="form-select" id="adminFilter" style="background:#334155;border-color:#475569;color:white;width:160px" onchange="filterBookings()">
+          <option value="">All Status</option>
+          <option value="Pending">Pending</option>
+          <option value="Confirmed">Confirmed</option>
+          <option value="Completed">Completed</option>
+        </select>
+      </div>
+      <div style="overflow-x:auto">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Customer</th>
+              <th>Phone</th>
+              <th>Route</th>
+              <th>Date</th>
+              <th>Car</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="adminTableBody">
+            <tr><td colspan="8" style="text-align:center;color:#64748B;padding:32px">No bookings yet. Submit a booking to see it here.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">🚕 On Track Taxi</div>
+        <p class="footer-desc">Professional taxi booking service across India. Safe, affordable and reliable outstation cab service for all your travel needs.</p>
+        <div style="display:flex;gap:12px;margin-top:16px">
+          <a href="tel:+918533932791" class="btn btn-primary" style="font-size:0.82rem;padding:8px 14px">📞 Call Now</a>
+          <a href="https://wa.me/918533932791" class="btn btn-whatsapp" style="font-size:0.82rem;padding:8px 14px" target="_blank">💬 WhatsApp</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-heading">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#booking">Book Taxi</a></li>
+          <li><a href="#cars">Our Cars</a></li>
+          <li><a href="#fare">Fare Calculator</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Popular Routes</div>
+        <ul class="footer-links">
+          <li><a href="#routes">Agra → Delhi</a></li>
+          <li><a href="#routes">Agra → Jaipur</a></li>
+          <li><a href="#routes">Agra → Mathura</a></li>
+          <li><a href="#routes">Agra → Lucknow</a></li>
+          <li><a href="#routes">Agra → Haridwar</a></li>
+          <li><a href="#routes">All India Routes</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Services</div>
+        <ul class="footer-links">
+          <li><a href="#services">Outstation Taxi</a></li>
+          <li><a href="#services">Airport Transfer</a></li>
+          <li><a href="#services">Local Cab</a></li>
+          <li><a href="#services">Tour Packages</a></li>
+          <li><a href="#services">Corporate Travel</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 On Track Taxi. All rights reserved. | UPI: 8533932791@ybl</p>
+      <p>Made with ❤️ for India's travellers | <a href="tel:+918533932791" style="color:#0EA5E9">+91 8533932791</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- SUCCESS MODAL -->
+<div class="modal-overlay" id="successModal">
+  <div class="modal-box">
+    <div class="modal-icon">✅</div>
+    <h2 class="modal-title">Booking Submitted!</h2>
+    <p class="modal-msg" id="modalMsg">Your booking details have been sent to WhatsApp. Our team will confirm your booking within minutes.</p>
+    <div style="display:flex;gap:12px">
+      <button onclick="closeModal()" class="btn btn-outline" style="flex:1;justify-content:center">Close</button>
+      <a href="https://wa.me/918533932791" class="btn btn-whatsapp" style="flex:1;justify-content:center" target="_blank">Open WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<!-- COPY SUCCESS -->
+<div id="copyToast" style="position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#22C55E;color:white;padding:12px 24px;border-radius:50px;font-weight:600;display:none;z-index:3000;animation:fadeInUp 0.3s ease">✅ UPI ID Copied!</div>
+
+<script>
+// ===== INDIA STATES & CITIES DATABASE =====
+const indiaData = {
+  "Andhra Pradesh": ["Visakhapatnam","Vijayawada","Guntur","Nellore","Kurnool","Rajahmundry","Tirupati","Kakinada","Kadapa","Anantapur","Ongole","Eluru","Vizianagaram","Srikakulam","Bhimavaram","Tenali","Proddatur","Hindupur","Nandyal","Machilipatnam","Chittoor","Adoni"],
+  "Arunachal Pradesh": ["Itanagar","Naharlagun","Pasighat","Namsai","Tawang","Ziro","Bomdila","Aalo","Roing","Tezu","Longding"],
+  "Assam": ["Guwahati","Silchar","Dibrugarh","Jorhat","Nagaon","Tinsukia","Tezpur","Bongaigaon","Dhubri","Diphu","Sivasagar","Goalpara","Haflong","Lakhimpur","Golaghat","Karimganj","Hailakandi"],
+  "Bihar": ["Patna","Gaya","Bhagalpur","Muzaffarpur","Purnia","Darbhanga","Bihar Sharif","Arrah","Begusarai","Katihar","Munger","Chhapra","Saharsa","Sasaram","Hajipur","Dehri","Siwan","Motihari","Nawada","Bettiah","Aurangabad","Sitamarhi","Madhubani"],
+  "Chhattisgarh": ["Raipur","Bhilai","Bilaspur","Korba","Rajnandgaon","Durg","Jagdalpur","Ambikapur","Chirmiri","Dhamtari","Raigarh","Mahasamund"],
+  "Goa": ["Panaji","Margao","Vasco da Gama","Mapusa","Ponda","Bicholim","Canacona","Quepem","Valpoi","Curchorem"],
+  "Gujarat": ["Ahmedabad","Surat","Vadodara","Rajkot","Bhavnagar","Jamnagar","Junagadh","Gandhinagar","Anand","Nadiad","Morbi","Mehsana","Bharuch","Valsad","Navsari","Amreli","Botad","Dahod","Porbandar","Surendranagar","Patan","Gandhidham","Dwarka","Somnath"],
+  "Haryana": ["Faridabad","Gurugram","Panipat","Ambala","Yamunanagar","Rohtak","Hisar","Karnal","Sonipat","Panchkula","Bhiwani","Bahadurgarh","Sirsa","Rewari","Jind","Thanesar","Kaithal","Palwal","Narnaul"],
+  "Himachal Pradesh": ["Shimla","Manali","Dharamsala","Solan","Mandi","Kullu","Baddi","Nahan","Palampur","Bilaspur","Hamirpur","Una","Kangra","Chamba","Kasauli","Dalhousie","Keylong","Rampur"],
+  "Jharkhand": ["Ranchi","Jamshedpur","Dhanbad","Bokaro","Deoghar","Phusro","Hazaribagh","Giridih","Ramgarh","Medininagar","Chirkunda","Chaibasa","Dumka"],
+  "Karnataka": ["Bengaluru","Mysuru","Hubli","Mangaluru","Belagavi","Davangere","Ballari","Vijayapura","Shivamogga","Tumkur","Raichur","Bidar","Gulbarga","Hassan","Shimoga","Udupi","Dharwad","Gadag","Chitradurga","Hospet","Madikeri","Chikkamagaluru"],
+  "Kerala": ["Thiruvananthapuram","Kochi","Kozhikode","Kollam","Thrissur","Alappuzha","Palakkad","Malappuram","Kannur","Kasaragod","Kottayam","Idukki","Pathanamthitta","Wayanad","Munnar","Thekkady","Kovalam","Varkala","Guruvayur"],
+  "Madhya Pradesh": ["Bhopal","Indore","Gwalior","Jabalpur","Ujjain","Sagar","Dewas","Satna","Ratlam","Rewa","Murwara","Singrauli","Burhanpur","Khandwa","Bhind","Chhindwara","Guna","Shivpuri","Vidisha","Chhatarpur","Damoh","Mandsaur","Khargone","Neemuch","Pithampur","Narsimhapur","Harda","Mhow","Morena"],
+  "Maharashtra": ["Mumbai","Pune","Nagpur","Nashik","Thane","Aurangabad","Solapur","Kolhapur","Amravati","Nanded","Sangli","Malegaon","Jalgaon","Akola","Latur","Dhule","Ahmednagar","Chandrapur","Parbhani","Ichalkaranji","Jalna","Ambarnath","Bhiwandi","Shirdi","Lonavala","Mahabaleshwar","Alibaug","Matheran","Ratnagiri","Sindhudurg"],
+  "Manipur": ["Imphal","Thoubal","Bishnupur","Churachandpur","Ukhrul","Senapati","Tamenglong","Chandel"],
+  "Meghalaya": ["Shillong","Tura","Jowai","Nongstoin","Baghmara","Resubelpara","Mairang"],
+  "Mizoram": ["Aizawl","Lunglei","Champhai","Kolasib","Lawngtlai","Saiha","Mamit"],
+  "Nagaland": ["Kohima","Dimapur","Mokokchung","Tuensang","Wokha","Zunheboto","Mon","Phek"],
+  "Odisha": ["Bhubaneswar","Cuttack","Rourkela","Brahmapur","Puri","Sambalpur","Balasore","Bhadrak","Baripada","Jharsuguda","Bargarh","Kendujhar","Paradip","Dhenkanal","Jeypore"],
+  "Punjab": ["Ludhiana","Amritsar","Jalandhar","Patiala","Bathinda","Mohali","Fatehgarh Sahib","Pathankot","Hoshiarpur","Batala","Moga","Firozpur","Sangrur","Faridkot","Muktsar","Ropar","Nawanshahr"],
+  "Rajasthan": ["Jaipur","Jodhpur","Kota","Bikaner","Ajmer","Udaipur","Bhilwara","Alwar","Bharatpur","Sikar","Pali","Sri Ganganagar","Tonk","Jaisalmer","Chittorgarh","Beawar","Hanumangarh","Dholpur","Bundi","Jhunjhunu","Churu","Barmer","Pushkar","Mount Abu","Nathdwara","Sawai Madhopur"],
+  "Sikkim": ["Gangtok","Namchi","Gyalshing","Mangan","Ravangla","Pelling","Lachung","Lachen"],
+  "Tamil Nadu": ["Chennai","Coimbatore","Madurai","Tiruchirappalli","Salem","Tirunelveli","Tiruppur","Vellore","Erode","Thanjavur","Dindigul","Ooty","Kodaikanal","Pondicherry","Karur","Nagercoil","Cuddalore","Kancheepuram","Ramanathapuram","Sivaganga","Tuticorin","Namakkal","Hosur","Krishnagiri"],
+  "Telangana": ["Hyderabad","Warangal","Nizamabad","Karimnagar","Ramagundam","Khammam","Mahbubnagar","Nalgonda","Adilabad","Suryapet","Miryalaguda","Mancherial","Jagtial","Siddipet"],
+  "Tripura": ["Agartala","Dharmanagar","Udaipur","Kailasahar","Belonia","Khowai","Ambassa"],
+  "Uttar Pradesh": ["Agra","Lucknow","Kanpur","Varanasi","Prayagraj","Meerut","Noida","Ghaziabad","Bareilly","Aligarh","Mathura","Vrindavan","Moradabad","Saharanpur","Gorakhpur","Jhansi","Firozabad","Ayodhya","Hathras","Etawah","Muzaffarnagar","Shahjahanpur","Rampur","Hapur","Etah","Mainpuri","Fatehpur","Rae Bareli","Sitapur","Lakhimpur","Hardoi","Unnao","Jaunpur","Gonda","Sultanpur","Faizabad","Azamgarh","Mau","Ballia","Deoria","Kushinagar","Mirzapur","Sonbhadra","Chitrakoot","Oraiya","Auraiya","Farrukhabad","Kannauj","Budaun","Bijnor","Amroha","Sambhal","Bulandshahr","Gautam Buddh Nagar","Mathura-Vrindavan","Agra Airport","Lucknow Airport","Varanasi Airport","Khajuraho"],
+  "Uttarakhand": ["Dehradun","Haridwar","Rishikesh","Nainital","Mussoorie","Roorkee","Haldwani","Rudrapur","Kashipur","Ramnagar","Pithoragarh","Almora","Pauri","Tehri","Chamoli","Badrinath","Kedarnath","Auli","Lansdowne","Chakrata"],
+  "West Bengal": ["Kolkata","Howrah","Durgapur","Asansol","Siliguri","Bardhaman","Malda","Baharampur","Habra","Kharagpur","Shantipur","Dankuni","Dhulian","Ranaghat","Haldia","Raiganj","Krishnanagar","Nabadwip","Darjeeling","Kalimpong","Bankura","Purulia","Cooch Behar","Jalpaiguri"],
+  "Andaman and Nicobar Islands": ["Port Blair","Diglipur","Rangat","Mayabunder","Car Nicobar"],
+  "Chandigarh": ["Chandigarh","Manimajra","Panchkula"],
+  "Dadra and Nagar Haveli": ["Silvassa","Naroli","Kharadpada","Galonda"],
+  "Daman and Diu": ["Daman","Diu","Moti Daman"],
+  "Delhi": ["New Delhi","Old Delhi","Dwarka","Rohini","Janakpuri","Laxmi Nagar","Saket","Karol Bagh","Connaught Place","IGI Airport","Indira Gandhi International Airport","South Delhi","North Delhi","East Delhi","West Delhi"],
+  "Jammu and Kashmir": ["Srinagar","Jammu","Anantnag","Baramulla","Sopore","Kathua","Udhampur","Poonch","Katra","Pahalgam","Gulmarg","Sonamarg","Leh","Kargil"],
+  "Ladakh": ["Leh","Kargil","Nubra Valley","Pangong","Zanskar","Diskit"],
+  "Lakshadweep": ["Kavaratti","Agatti","Amini","Androth"],
+  "Puducherry": ["Puducherry","Karaikal","Yanam","Mahe"]
+};
+
+const carRates = {
+  dzire:13,ertiga:15,innova:17,crysta:20,suv:18,sedan:14,tempo:25,luxury:35
+};
+const carNames = {
+  dzire:"Swift Dzire",ertiga:"Ertiga",innova:"Innova",crysta:"Innova Crysta",suv:"SUV",sedan:"Sedan",tempo:"Tempo Traveller",luxury:"Luxury Car"
+};
+
+let allBookings = [];
+let bookingCounter = 1;
+
+// Populate states
+function initStates(){
+  const states = Object.keys(indiaData).sort();
+  ['pickupState','dropState'].forEach(id=>{
+    const sel = document.getElementById(id);
+    states.forEach(s=>{
+      const opt = document.createElement('option');
+      opt.value = s; opt.textContent = s;
+      sel.appendChild(opt);
+    });
+  });
+}
+
+function loadCities(type){
+  const state = document.getElementById(type+'State').value;
+  const inputId = type+'CityInput';
+  const hiddenId = type+'City';
+  document.getElementById(inputId).value = '';
+  document.getElementById(hiddenId).value = '';
+  document.getElementById(type+'Suggestions').classList.remove('active');
+  if(state && indiaData[state]){
+    document.getElementById(inputId).placeholder = 'Type city name...';
+  }
+}
+
+function filterCities(type){
+  const state = document.getElementById(type+'State').value;
+  const query = document.getElementById(type+'CityInput').value.toLowerCase().trim();
+  const sugDiv = document.getElementById(type+'Suggestions');
+  const hiddenInput = document.getElementById(type+'City');
+  
+  if(!query || !state || !indiaData[state]){
+    sugDiv.classList.remove('active');
+    return;
+  }
+  
+  const cities = indiaData[state].filter(c => c.toLowerCase().includes(query));
+  if(cities.length === 0){ sugDiv.classList.remove('active'); return; }
+  
+  sugDiv.innerHTML = '';
+  cities.slice(0,10).forEach(city=>{
+    const div = document.createElement('div');
+    div.className = 'suggestion-item';
+    div.textContent = city;
+    div.onclick = ()=>{
+      document.getElementById(type+'CityInput').value = city;
+      hiddenInput.value = city;
+      sugDiv.classList.remove('active');
+    };
+    sugDiv.appendChild(div);
+  });
+  sugDiv.classList.add('active');
+}
+
+// Close dropdowns on outside click
+document.addEventListener('click', e=>{
+  if(!e.target.closest('.search-dropdown')){
+    document.querySelectorAll('.suggestions-list').forEach(s=>s.classList.remove('active'));
+  }
+});
+
+// Set min date to today
+const today = new Date().toISOString().split('T')[0];
+document.getElementById('travelDate').min = today;
+
+// BOOKING SUBMISSION
+function submitBooking(e){
+  e.preventDefault();
+  
+  const pickupCity = document.getElementById('pickupCityInput').value || document.getElementById('pickupCity').value;
+  const dropCity = document.getElementById('dropCityInput').value || document.getElementById('dropCity').value;
+  
+  const carSelected = document.querySelector('input[name="carType"]:checked');
+  if(!carSelected){ alert('Please select a car type'); return; }
+  const paySelected = document.querySelector('input[name="payMethod"]:checked');
+  
+  const booking = {
+    id: 'OTT'+String(bookingCounter++).padStart(4,'0'),
+    name: document.getElementById('custName').value,
+    phone: document.getElementById('custPhone').value,
+    email: document.getElementById('custEmail').value,
+    pickupState: document.getElementById('pickupState').value,
+    pickupCity: pickupCity,
+    pickupAddress: document.getElementById('pickupAddress').value,
+    dropState: document.getElementById('dropState').value,
+    dropCity: dropCity,
+    dropAddress: document.getElementById('dropAddress').value,
+    date: document.getElementById('travelDate').value,
+    time: document.getElementById('travelTime').value,
+    tripType: document.getElementById('tripType').value,
+    passengers: document.getElementById('passengers').value,
+    luggage: document.getElementById('luggage').value,
+    car: carSelected.value,
+    payment: paySelected ? paySelected.value : 'Cash',
+    notes: document.getElementById('specialNotes').value,
+    status: 'Pending',
+    timestamp: new Date().toLocaleString()
+  };
+  
+  allBookings.unshift(booking);
+  updateAdminDashboard();
+  
+  // WhatsApp Message
+  const msg = `🚕 *NEW TAXI BOOKING — ON TRACK TAXI*
+
+*Booking ID:* ${booking.id}
+
+*👤 CUSTOMER DETAILS*
+Name: ${booking.name}
+Phone: ${booking.phone}
+Email: ${booking.email || 'Not provided'}
+
+*📍 PICKUP LOCATION*
+State: ${booking.pickupState}
+City: ${booking.pickupCity}
+Address: ${booking.pickupAddress}
+
+*🏁 DROP LOCATION*
+State: ${booking.dropState}
+City: ${booking.dropCity}
+Address: ${booking.dropAddress || 'Not specified'}
+
+*🗓️ TRAVEL DETAILS*
+Date: ${booking.date}
+Time: ${booking.time}
+Trip Type: ${booking.tripType}
+Passengers: ${booking.passengers}
+Luggage: ${booking.luggage}
+
+*🚗 CAR SELECTED*
+${booking.car}
+
+*💳 PAYMENT METHOD*
+${booking.payment}
+
+*📝 SPECIAL INSTRUCTIONS*
+${booking.notes || 'None'}
+
+_Booking submitted via OnTrackTaxi.com_`;
+  
+  const waURL = `https://wa.me/918533932791?text=${encodeURIComponent(msg)}`;
+  
+  document.getElementById('modalMsg').textContent = `Booking ID: ${booking.id} — Your details will open in WhatsApp. Our team will confirm within minutes.`;
+  document.getElementById('successModal').classList.add('show');
+  
+  setTimeout(()=>{ window.open(waURL, '_blank'); }, 800);
+  
+  document.getElementById('bookingForm').reset();
+}
+
+function closeModal(){ document.getElementById('successModal').classList.remove('show'); }
+
+// ADMIN DASHBOARD
+function updateAdminDashboard(){
+  const total = allBookings.length;
+  const pending = allBookings.filter(b=>b.status==='Pending').length;
+  const confirmed = allBookings.filter(b=>b.status==='Confirmed').length;
+  const completed = allBookings.filter(b=>b.status==='Completed').length;
+  
+  document.getElementById('totalBookings').textContent = total;
+  document.getElementById('pendingBookings').textContent = pending;
+  document.getElementById('confirmedBookings').textContent = confirmed;
+  document.getElementById('completedBookings').textContent = completed;
+  
+  renderBookings(allBookings);
+}
+
+function renderBookings(bookings){
+  const tbody = document.getElementById('adminTableBody');
+  if(bookings.length === 0){
+    tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;color:#64748B;padding:32px">No bookings found.</td></tr>';
+    return;
+  }
+  tbody.innerHTML = bookings.map((b,i)=>`
+    <tr>
+      <td style="color:#0EA5E9;font-weight:700">${b.id}</td>
+      <td>${b.name}</td>
+      <td><a href="tel:${b.phone}" style="color:#0EA5E9">${b.phone}</a></td>
+      <td>${b.pickupCity} → ${b.dropCity}</td>
+      <td>${b.date} ${b.time}</td>
+      <td>${b.car}</td>
+      <td><span class="status-badge status-${b.status.toLowerCase()}">${b.status}</span></td>
+      <td>
+        <select onchange="changeStatus(${allBookings.indexOf(b)},this.value)" style="background:#475569;border:none;color:white;padding:4px 8px;border-radius:6px;font-size:0.78rem;cursor:pointer">
+          <option ${b.status==='Pending'?'selected':''}>Pending</option>
+          <option ${b.status==='Confirmed'?'selected':''}>Confirmed</option>
+          <option ${b.status==='Completed'?'selected':''}>Completed</option>
+        </select>
+      </td>
+    </tr>
+  `).join('');
+}
+
+function changeStatus(idx, status){
+  allBookings[idx].status = status;
+  updateAdminDashboard();
+}
+
+function filterBookings(){
+  const search = document.getElementById('adminSearch').value.toLowerCase();
+  const filter = document.getElementById('adminFilter').value;
+  let filtered = allBookings;
+  if(filter) filtered = filtered.filter(b=>b.status===filter);
+  if(search) filtered = filtered.filter(b=> b.name.toLowerCase().includes(search) || b.phone.includes(search) || b.pickupCity.toLowerCase().includes(search) || b.dropCity.toLowerCase().includes(search) || b.id.toLowerCase().includes(search));
+  renderBookings(filtered);
+}
+
+function toggleAdmin(){ document.getElementById('adminPanel').style.display = document.getElementById('adminPanel').style.display==='none' ? 'block' : 'block'; }
+
+// FARE CALCULATOR
+function calculateFare(){
+  const from = document.getElementById('fareFrom').value;
+  const to = document.getElementById('fareTo').value;
+  const km = parseFloat(document.getElementById('fareKm').value);
+  const carKey = document.getElementById('fareCarType').value;
+  
+  if(!from || !to || !km || km < 1){ alert('Please fill all fare calculator fields'); return; }
+  
+  const rate = carRates[carKey];
+  const base = Math.round(km * rate);
+  const da = 300;
+  const total = base + da;
+  
+  document.getElementById('fareRoute').textContent = `${from} → ${to}`;
+  document.getElementById('fareDistance').textContent = `${km} km`;
+  document.getElementById('fareCarName').textContent = carNames[carKey];
+  document.getElementById('fareBase').textContent = `₹${base.toLocaleString()}`;
+  document.getElementById('fareDA').textContent = `₹${da}`;
+  document.getElementById('fareTotal').textContent = `₹${total.toLocaleString()}`;
+  
+  document.getElementById('fareResult').classList.add('show');
+}
+
+// COPY UPI
+function copyUPI(){
+  navigator.clipboard.writeText('8533932791@ybl').then(()=>{
+    const toast = document.getElementById('copyToast');
+    toast.style.display = 'block';
+    setTimeout(()=>{ toast.style.display='none'; }, 2500);
+  });
+}
+
+// BOOK CAR (scroll to form)
+function bookCar(car){
+  document.getElementById('booking').scrollIntoView({behavior:'smooth'});
+  setTimeout(()=>{
+    document.querySelectorAll('input[name="carType"]').forEach(r=>{ if(r.value===car){ r.checked=true; } });
+  }, 500);
+}
+
+// BOOK ROUTE
+function bookRoute(from, to){
+  document.getElementById('booking').scrollIntoView({behavior:'smooth'});
+  setTimeout(()=>{
+    document.getElementById('pickupCityInput').value = from;
+    document.getElementById('pickupCity').value = from;
+    document.getElementById('dropCityInput').value = to;
+    document.getElementById('dropCity').value = to;
+  }, 600);
+}
+
+// FAQ
+function toggleFAQ(btn){
+  const answer = btn.nextElementSibling;
+  const isOpen = answer.classList.contains('open');
+  document.querySelectorAll('.faq-a').forEach(a=>a.classList.remove('open'));
+  document.querySelectorAll('.faq-q').forEach(q=>q.classList.remove('open'));
+  if(!isOpen){ answer.classList.add('open'); btn.classList.add('open'); }
+}
+
+// MOBILE MENU
+function toggleMenu(){ document.getElementById('mobileMenu').classList.toggle('open'); }
+function closeMobile(){ document.getElementById('mobileMenu').classList.remove('open'); }
+
+// CONTACT WHATSAPP
+function sendContactWA(){
+  const name = document.getElementById('contactName').value;
+  const phone = document.getElementById('contactPhone').value;
+  const msg = document.getElementById('contactMsg').value;
+  if(!name || !phone){ alert('Please enter your name and phone number'); return; }
+  const text = `Hello On Track Taxi! 👋\n\nName: ${name}\nPhone: ${phone}\n\nMessage: ${msg}`;
+  window.open(`https://wa.me/918533932791?text=${encodeURIComponent(text)}`,'_blank');
+}
+
+// SCROLL ANIMATIONS
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); } });
+},{threshold:0.1});
+document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
+
+// NAVBAR SCROLL
+window.addEventListener('scroll',()=>{
+  const nav = document.getElementById('navbar');
+  if(window.scrollY>50){ nav.style.boxShadow='0 4px 20px rgba(0,0,0,0.12)'; }
+  else { nav.style.boxShadow='none'; }
+});
+
+// INIT
+initStates();
+</script>
+</body>
+</html>
